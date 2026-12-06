@@ -7,11 +7,13 @@ Data Analyst and Generative AI engineer who has a good background in data analyt
 
 ### Working History:
 
-- **May,2023 - Now**: Working at PwC in Riyadh, Saudi Arabia as Data Analyst and Generative AI Developer.
+- **JUN,2025 - Now**: Working at Etisalat UAE Remotely, Egypt as AI Senior Solution Architect.
+
+- **MAY,2023 - MAY-2025**: Working at PwC in Riyadh, Saudi Arabia as Data Analyst and Generative AI Developer.
   
-- **Dec,2022 - May-2023**: Working at TecSolutionGroup in Riyadh, Saudi Arabia as Data Analyst and AI Engineer.
+- **DEC,2022 - MAY-2023**: Working at TecSolutionGroup in Riyadh, Saudi Arabia as Data Analyst and AI Engineer.
  
-- **Mar,2022 - Dec,2022**: At Huawei as a Software Engineer Egypt AUTIN Team and TL for "Reporting" using BI tools.
+- **MAR,2022 - JAN,2022**: At Huawei as a Software Engineer Egypt AUTIN Team and TL for "Reporting" using BI tools.
 
 ### Education:
 - **Postgraduat Studies Apr,2021 - Jan,2022**: Graduate from ITI 9-months diploma at Artificial Intelligence Track.
