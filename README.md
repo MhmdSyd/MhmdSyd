@@ -1,161 +1,134 @@
-<h1 align="center"> Hi <img src="https://github.com/mitul3737/mitul3737/blob/main/Wave.gif" width="55" height="55">, This is Mohamed Elsayed </h1>
-<h3 align="center"> AI Senior Solution Architect</h3>
+<h1 align="center">Hi, I'm Mohamed Elsayed Diab 👋</h1>
 
-### About Me:
+<h3 align="center">AI Senior Solution Architect</h3>
 
-Data Analyst and Generative AI engineer who has a good background in data analytics, data science and other branches of artificial intelligence.
+<p align="center">
+  I turn business requirements into enterprise AI systems that ship.
+</p>
 
-### Working History:
+<p align="center">
+  <a href="https://mhmdsyd.github.io/MhmdSyd-Protfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://mhmdsyd.github.io/MhmdSyd-Protfolio/cv/Mohamed_Elsayed_Diab_CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download_CV-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mhmdsyd/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:M.Elsayed.Diab@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-- **JUN,2025 - Now**: Working at Etisalat UAE Remotely, Egypt as AI Senior Solution Architect.
+---
 
-- **MAY,2023 - MAY-2025**: Working at PwC in Riyadh, Saudi Arabia as Data Analyst and Generative AI Developer.
-  
-- **DEC,2022 - MAY-2023**: Working at TecSolutionGroup in Riyadh, Saudi Arabia as Data Analyst and AI Engineer.
- 
-- **MAR,2022 - JAN,2022**: At Huawei as a Software Engineer Egypt AUTIN Team and TL for "Reporting" using BI tools.
+## 👤 About Me
 
-### Education:
-- **Postgraduat Studies Apr,2021 - Jan,2022**: Graduate from ITI 9-months diploma at Artificial Intelligence Track.
+I design enterprise AI and Generative AI solutions: running requirement workshops, assessing feasibility, writing high-level and low-level designs, and guiding engineering teams through to delivery.
 
-- **2015 - 2020**: Graduated from the faculty of Engineering at Menofia University with a bachelor's degree.
+Earlier in my career I built dashboards, ETL pipelines and full-stack apps at PwC, Tec Solution and Huawei.
 
+**5+** years of experience &nbsp;•&nbsp; **4** companies &nbsp;•&nbsp; **10+** projects &nbsp;•&nbsp; **9** certificates
 
-<h3 align="center"> ===========> Projects <============ </h3>
-  
- ### Data Analysis Projects:
-  
-> <a href="https://github.com/MhmdSyd/Covid_19_DashBoard_Tracker" target="_blank">Global COVID-19 Tracker Dashboard</a>
-  
-> <a href="https://github.com/MhmdSyd/Film_Recommendation" target="_blank">Film Recommendation and Netflix Data Analysis</a>
-  
-> <a href="https://github.com/MhmdSyd/FIFA22-Player-Card" target="_blank"> FIFA 22 Player Card Dashboard </a>
+---
 
-> <a href="https://www.kaggle.com/mhmdsyed/fifa-19-dream-team" target="_blank"> FIFA 19 | Dream Team ⚽️ </a>
+## 🧭 How I Deliver a Solution
 
-> <a href="https://www.kaggle.com/mhmdsyed/seoul-bike-basic-eda-for-everyone" target="_blank"> Seoul Bike 🚴‍♂️ | Basic EDA for Everyone 😊 </a>
+| Step | What happens |
+|:---|:---|
+| **1. BRD** | Run workshops with stakeholders to capture and validate requirements |
+| **2. Assess** | Review feasibility, scope, risks and dependencies before design starts |
+| **3. SDD** | Write high-level and low-level designs, integration approach and prerequisites |
+| **4. Build** | Guide engineers through delivery and secure client sign-off |
 
-<br />
-  
-### Machine Learning Projects:
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/titanic-survival-prediction-with-ml">Titanic | Survival Prediction with ML.</a>
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/dry-beans-final-teamup">Dry Beans Classification | Kaggle Competition.</a>
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/seoul-bike-rental-regression-model">Seoul Bike Rental 🚴‍♂️ Regression | Kaggle Competition.</a>
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/30-day-ml-starter-eda-simple-xgboost-model">30 Day ML Starter | EDA + Simple XGBoost Model.</a>
-<br />
-  
-### Deep Learning Compurter Vision Projects:
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/face-mask-detection-yolov5"> Face Mask Detection | YOLOv5.</a>
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/digital-handwriting-recognizer"> Digital Handwriting Recognizer ✍️.</a>
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/cnn-for-arabic-handwritten-characters"> CNN for Arabic Handwritten Characters ✍️ | Kaggle Compitition.</a>
-  
-  > <a href="https://www.kaggle.com/mhmdsyed/gender-classification-using-keras"> Gender Classification 🧍🏻‍♀️| 🧍‍♂️ Using Keras.</a>
-  <br />  
-  
-<h3 align="center"> ===========> Certifications <============ </h3>
+---
 
-  <table border="0"; align="center" >
-    <tr>
-      <th>Data Analysis</th>
-      <th>Data Science</th>
-   </tr>
-    
-   <tr>
-      <td><a href="https://bit.ly/3poS9yq"> Data Analysis with Python Track | DataCamp </a></td>
-      <td><a href="https://bit.ly/3Iu4tFg"> Data Scientist with Python Track | DataCamp </a></td>
-   </tr>
-   <tr>
-      <td><a href="https://bit.ly/3Hx3gvn"> Data Analysis with Python | FreeCodeCamp </a></td>
-      <td><a href="https://bit.ly/3M7I2rF"> Machine Learning with Python | FreeCodeCamp </a></td>
-   </tr>
-   <tr>
-      <td><a href="https://bit.ly/3snt4Ga"> Data Analyst Career Track | 365DataScience </a></td>
-      <td><a href="https://bit.ly/3pjmKgL"> Data Science Career Track | 365DataScience </a></td>
-   </tr>
-   <tr>
-      <td><a href="https://bit.ly/35EnFBO"> Data Analytics Fundamentals | AWS Foundations </a></td>
-      <td><a href="https://bit.ly/3JS930m"> Machine Learning Basics | AWS Foundations </a></td>
-   </tr>
-  </table>
-  
-<br />  
-  
-  <h3 align="center"> ===========> 🔧 Technical Skills <============ </h3>
-  <p align="center">
-      <img align="center" alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue">
-      <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-       <img align="center" alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-      <img align="center" alt="Power BI" src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white">
-      <img align="center" alt="Excel" src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
-      <img align="center" alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
-      <img align="center" alt="Git" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white">
-  </p>
-  <br />
+## 💼 Experience
 
-  <p align="center">
-  <img align="center" alt="vscode" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white">
-  <img align="center" alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white">
-  <img align="center" alt="linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img align="center" alt="aws" src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white">
-  <img align="center" alt="colab" src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252">
-  
-    
-    
-  </p>
-  <br /> 
-  
-  <p align="center">
-    <img align="center" alt="html" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-    <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-    <img align="center" alt="bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
-    <img align="center" alt="photoshop" src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black">
-    
-    
-  </p>
-  <br /> 
-  <h3 align="center"> ===========> 🔧 Python Skills <============ </h3>
-  <p align="center">
-    <img align="center" alt="Numpy" src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white">
-    <img align="center" alt="Scipy" src="https://img.shields.io/badge/SciPy-654FF0?style=for-the-badge&logo=SciPy&logoColor=white">
-    <img align="center" alt="Pandas" src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white">
-    <img align="center" alt="sklearn" src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white">
-    
-  </p>
-  <br /> 
-  
-  <p align="center">
-    <img align="center" alt="ploty" src="https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white">
-    <img align="center" alt="dash" src="https://img.shields.io/badge/dash-008DE4?style=for-the-badge&logo=dash&logoColor=white">
-    <img align="center" alt="tensorflow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white">
-    <img align="center" alt="pytorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white">
-    
-  </p>
-  <br /> 
-  
-### Connect with me:
+**AI Senior Solution Architect** · e& UAE (Remote, Egypt) · *Jun 2025 – Present*
+- Lead BRD workshops and assess feasibility, scope, risks and dependencies
+- Author SDDs covering HLD, LLD and integration approach
+- Design end-to-end AI and GenAI architectures with LLMs, APIs and enterprise systems
+- Lead design reviews and coordinate engineers through delivery
 
-<a href="https://www.kaggle.com/mhmdsyed" target="blank">
-  <img align="left" alt="Github" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white">
-  </a>
-<a href="https://twitter.com/Mohamed87489779" >
-  
-  <img align="left" alt="Twitter" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white">
-  </a>
-<a href="https://www.behance.net/euzma216fd81">
-<img align="left" alt="Behance" src="https://img.shields.io/badge/-Behance-blue?style=for-the-badge&logo=behance&logoColor=white">
-  </a>
-<a href="https://www.linkedin.com/in/mhmdsyd/">
-<img align="left" alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<br />
-  
- ###  &#x1f4c8; GitHub Stats:
-  
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MhmdSyd&show_icons=true&theme=tokyonight)
+**Data Analyst and AI Engineer** · PwC Middle East (Saudi Arabia) · *May 2023 – May 2025*
+- Built interactive Power BI dashboards and trained non-technical users
+- Automated ETL with Alteryx, Python and VBA
+- Developed GenAI and RAG demo apps with Django and Bootstrap
+
+**Data Analyst** · Tec Solution Group (Saudi Arabia) · *Dec 2022 – May 2023*
+- Power BI reports, plus data mining, cleaning and modelling with Python
+- Extracted data from PDFs and images into structured datasets
+
+**Software Engineer** · Huawei (Egypt) · *Mar 2022 – Dec 2022*
+- Led reporting with Power BI, ECharts and Plotly
+- Automated business workflows and built full-stack web apps
+
+---
+
+## 🛠️ Skills
+
+**Architecture & AI**
+
+![Solution Architecture](https://img.shields.io/badge/Solution_Architecture-111827?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Data & Automation**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Alteryx](https://img.shields.io/badge/Alteryx-0078C0?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_&_VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Engineering & Tools**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-E44C30?style=flat-square&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+---
+
+## 🚀 Selected Projects
+
+| Area | Projects |
+|:---|:---|
+| **Data Analysis** | [Global COVID-19 Tracker Dashboard](https://github.com/MhmdSyd/Covid_19_DashBoard_Tracker) · [Film Recommendation & Netflix Analysis](https://github.com/MhmdSyd/Film_Recommendation) · [FIFA 22 Player Card Dashboard](https://github.com/MhmdSyd/FIFA22-Player-Card) |
+| **Machine Learning** | [Titanic Survival Prediction](https://www.kaggle.com/mhmdsyed/titanic-survival-prediction-with-ml) · [Dry Beans Classification](https://www.kaggle.com/mhmdsyed/dry-beans-final-teamup) · [Seoul Bike Rental Regression](https://www.kaggle.com/mhmdsyed/seoul-bike-rental-regression-model) |
+| **Computer Vision** | [Face Mask Detection (YOLOv5)](https://www.kaggle.com/mhmdsyed/face-mask-detection-yolov5) · [Digital Handwriting Recognizer](https://www.kaggle.com/mhmdsyed/digital-handwriting-recognizer) · [Arabic Handwritten Characters CNN](https://www.kaggle.com/mhmdsyed/cnn-for-arabic-handwritten-characters) |
+
+👉 More on my [portfolio](https://mhmdsyd.github.io/MhmdSyd-Protfolio/#projects) and [Kaggle](https://www.kaggle.com/mhmdsyed).
+
+---
+
+## 🎓 Education & Certifications
+
+- **AI Track, 9-month diploma** · Information Technology Institute (ITI), Cairo · *2021*
+- **B.Sc. Electrical Power Engineering** · Menofia University · *2015 – 2020*
+- Data Analysis & Data Scientist tracks · DataCamp, freeCodeCamp, AWS, 365DataScience ([see all certificates](https://mhmdsyd.github.io/MhmdSyd-Protfolio/#certificates))
+
+**Languages:** Arabic (Native) · English (Proficient)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MhmdSyd&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdSyd&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+Open to solution architecture and GenAI work.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mhmdsyd/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.kaggle.com/mhmdsyed"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
+  <a href="https://leetcode.com/MhmdSyd/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+  <a href="https://www.behance.net/euzma216fd81"><img alt="Behance" src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"></a>
+</p>
