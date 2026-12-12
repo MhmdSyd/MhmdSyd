@@ -38,7 +38,7 @@ Earlier in my career I built dashboards, ETL pipelines and full-stack apps at Pw
 
 ## 💼 Experience
 
-**AI Senior Solution Architect** · e& UAE (Remote, Egypt) · *Jun 2025 – Present*
+**AI Senior Solution Architect** · etisalat UAE (Remote, Egypt) · *Jun 2025 – Present*
 - Lead BRD workshops and assess feasibility, scope, risks and dependencies
 - Author SDDs covering HLD, LLD and integration approach
 - Design end-to-end AI and GenAI architectures with LLMs, APIs and enterprise systems
